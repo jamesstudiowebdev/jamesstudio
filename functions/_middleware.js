@@ -98,7 +98,7 @@ export async function onRequest(context) {
             </p>
 
             <!-- Horizontal Action Cards -->
-            <div class="animate-fade-up delay-300 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 text-left">
+            <div class="animate-fade-up delay-300 grid grid-cols-1 max-w-xs mx-auto gap-4 pt-6 text-left">
                 <!-- Email Card -->
                 <a href="mailto:hello@jamesstudio.uk"
                    class="group bg-white border border-[#1A1A1A]/10 rounded-2xl p-6 hover:border-[#1A1A1A] transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
@@ -115,44 +115,6 @@ export async function onRequest(context) {
                         </div>
                         <h2 class="text-base font-bold text-[#1A1A1A]">Email Us</h2>
                         <p class="text-xs text-neutral-500 mt-1">hello@jamesstudio.uk</p>
-                    </div>
-                </a>
-
-                <!-- Client Portal Card -->
-                <a href="https://client.jamesstudio.uk"
-                   class="group bg-white border border-[#1A1A1A]/10 rounded-2xl p-6 hover:border-[#1A1A1A] transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-9 h-9 rounded-full bg-neutral-100 flex items-center justify-center">
-                                <svg class="w-4 h-4 text-[#1A1A1A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-                                </svg>
-                            </div>
-                            <svg class="w-4 h-4 text-neutral-400 group-hover:text-[#1A1A1A] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
-                            </svg>
-                        </div>
-                        <h2 class="text-base font-bold text-[#1A1A1A]">Client Portal</h2>
-                        <p class="text-xs text-neutral-500 mt-1">client.jamesstudio.uk</p>
-                    </div>
-                </a>
-
-                <!-- Admin Card -->
-                <a href="https://admin.jamesstudio.uk"
-                   class="group bg-white border border-[#1A1A1A]/10 rounded-2xl p-6 hover:border-[#1A1A1A] transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
-                    <div>
-                        <div class="flex items-center justify-between mb-4">
-                            <div class="w-9 h-9 rounded-full bg-neutral-100 flex items-center justify-center">
-                                <svg class="w-4 h-4 text-[#1A1A1A]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
-                                </svg>
-                            </div>
-                            <svg class="w-4 h-4 text-neutral-400 group-hover:text-[#1A1A1A] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M7 7h10v10"></path>
-                            </svg>
-                        </div>
-                        <h2 class="text-base font-bold text-[#1A1A1A]">Admin</h2>
-                        <p class="text-xs text-neutral-500 mt-1">admin.jamesstudio.uk</p>
                     </div>
                 </a>
             </div>
