@@ -3,21 +3,21 @@ export async function onRequest(context) {
   const url = new URL(request.url);
 
   // Toggle maintenance mode here
-  const MAINTENANCE_MODE = false;
+  const MAINTENANCE_MODE = true;
 
-  // Allow favicon requests even during maintenance
-  if (url.pathname.includes('favicon')) {
+  // Allow only the favicon during maintenance
+  if (url.pathname === '/assets/favicon.svg') {
     return context.next();
   }
 
-  // If maintenance mode is enabled, show maintenance page
+  // If maintenance mode is enabled, show the security alert page
   if (MAINTENANCE_MODE) {
     const maintenancePage = `<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>James Studio — Back Soon</title>
+    <title>James Studio — Security Alert</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg?v=2">
     <meta name="robots" content="noindex, follow">
 
@@ -82,11 +82,11 @@ export async function onRequest(context) {
         </a>
     </nav>
 
-    <!-- Main Hero / Back Soon Content -->
+    <!-- Main Security Alert Content -->
     <main class="flex-grow flex items-center justify-center px-6 py-20 text-center">
         <div class="max-w-3xl mx-auto space-y-6 w-full">
-            <p class="animate-fade-up text-xs uppercase font-bold tracking-widest text-neutral-400">
-                Maintenance
+            <p class="animate-fade-up text-xs uppercase font-bold tracking-widest text-red-600">
+                Automated security alert
             </p>
 
             <h1 class="animate-fade-up delay-100 text-5xl sm:text-7xl md:text-8xl font-extrabold tracking-tight leading-[0.9] text-[#1A1A1A]">
@@ -94,7 +94,7 @@ export async function onRequest(context) {
             </h1>
 
             <p class="animate-fade-up delay-200 text-base md:text-lg text-neutral-600 max-w-md mx-auto leading-relaxed">
-                We're currently making a few updates to the <span class="font-semibold text-black">James Studio</span> website. Need to reach us in the meantime?
+                The <span class="font-semibold text-black">James Studio</span> website is temporarily offline because of a security breach, flagged by an automated security alert. Need to reach us in the meantime?
             </p>
 
             <!-- Horizontal Action Cards -->
