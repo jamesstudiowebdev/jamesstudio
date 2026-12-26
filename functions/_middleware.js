@@ -94,13 +94,13 @@ export async function onRequest(context) {
             </h1>
 
             <p class="animate-fade-up delay-200 text-base md:text-lg text-neutral-600 max-w-md mx-auto leading-relaxed">
-                The <span class="font-semibold text-black">James Studio</span> website is temporarily offline because of a security breach, flagged by an automated security alert. Need to reach us in the meantime?
+                The <span class="font-semibold text-black">James Studio</span> website is temporarily offline because of a security breach, flagged by an automated security alert. The database has been paused, and the client, admin and developer portals will not respond. Need to reach us in the meantime?
             </p>
 
             <!-- Horizontal Action Cards -->
             <div class="animate-fade-up delay-300 grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 text-left">
                 <!-- Email Card -->
-                <a href="https://admin.jamesstudio.uk/mail?subject=Reaching+out+directly+%E2%80%94+your+site+was+under+maintenance&to=hello%40jamesstudio.uk&warn=true"
+                <a href="mailto:hello@jamesstudio.uk"
                    class="group bg-white border border-[#1A1A1A]/10 rounded-2xl p-6 hover:border-[#1A1A1A] transition-all duration-300 hover:shadow-sm flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
